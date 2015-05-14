@@ -1,5 +1,3 @@
-# Overloaded functions binding
-
 Currently there is no ability to bind into `v8pp` a set of overloaded C++ functions with the same name. The solution is to use generic `v8::FunctionCallback` in order to dispatch appropriate function overloading from there:
 
 ```c++
